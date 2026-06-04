@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:name="logo_group"
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+
+        <!-- Layer 1: Ambient Backdrop Shadow / Glow -->
+        <path
+            android:pathData="M 54 54 m -42, 0 a 42,42 0 1,0 84,0 a 42,42 0 1,0 -84,0"
+            android:fillColor="#1500F0FF" />
+        <path
+            android:pathData="M 54 54 m -34, 0 a 34,34 0 1,0 68,0 a 34,34 0 1,0 -68,0"
+            android:fillColor="#227000FF" />
+
+        <!-- Layer 2: Speed Orbits or Ripple Rings (Neon Cyan & Purple) -->
+        <path
+            android:pathData="M 28 80 C 18 68 18 50 28 38"
+            android:strokeWidth="2.5"
+            android:strokeColor="#FF00F0FF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M 20 72 C 12 62 12 48 20 38"
+            android:strokeWidth="1.2"
+            android:strokeColor="#5500F0FF"
+            android:strokeLineCap="round" />
+
+        <path
+            android:pathData="M 80 28 C 90 40 90 58 80 70"
+            android:strokeWidth="2.5"
+            android:strokeColor="#FF7000FF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M 88 36 C 96 46 96 60 88 70"
+            android:strokeWidth="1.2"
+            android:strokeColor="#557000FF"
+            android:strokeLineCap="round" />
+
+        <!-- Layer 3: Main Teardrop Shield (Premium Dark Glassmorphism) -->
+        <path
+            android:pathData="M 54 22 C 38 41 34 50 34 64 C 34 75 43 84 54 84 C 65 84 74 75 74 64 C 74 50 70 41 54 22 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="54"
+                    android:startY="22"
+                    android:endX="54"
+                    android:endY="84"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#FF111B30" />
+                    <item android:offset="1" android:color="#FF080E1A" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Layer 4: Glass Rim Highlight (Neon Stroke) -->
+        <path
+            android:pathData="M 54 23 C 39 42 35 51 35 64 C 35 74 44 83 54 83 C 64 83 73 74 73 64 C 73 51 69 42 54 23 Z"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="54"
+                    android:startY="23"
+                    android:endX="54"
+                    android:endY="83"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#FF00F0FF" />
+                    <item android:offset="0.5" android:color="#77A000FF" />
+                    <item android:offset="1" android:color="#FF7000FF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Layer 5: Glowing Bolt Core (The speed element) -->
+        <path
+            android:pathData="M 58 35 L 42 56 L 52 56 L 46 75 L 68 50 L 54 50 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="42"
+                    android:startY="35"
+                    android:endX="68"
+                    android:endY="75"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#FF00FFFF" />
+                    <item android:offset="0.5" android:color="#FFAA00FF" />
+                    <item android:offset="1" android:color="#FF7000FF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Layer 6: Bright Inner Light Gloss Core of the Bolt -->
+        <path
+            android:pathData="M 57.5 37 L 45 54 L 52 54 L 48 70 L 64 51 L 53.5 51 Z"
+            android:fillColor="#EEFFFFFF" />
+
+        <!-- Layer 7: Glossy Top Lens Flare -->
+        <path
+            android:pathData="M 54 25 C 44 38 40 45 38 52 C 45 42 55 40 66 45 C 68 42 64 38 54 25 Z"
+            android:fillColor="#33FFFFFF" />
+
+    </group>
+</vector>

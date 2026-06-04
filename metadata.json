@@ -1,0 +1,6 @@
+{
+  "name": "SwiftDrop",
+  "description": "An ultra-fast, local Wi-Fi file sharing application powered by peer-to-peer discovery and multi-threaded transfers with premium glassmorphism interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
